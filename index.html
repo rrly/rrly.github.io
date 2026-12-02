@@ -258,6 +258,7 @@
         <button class="proj-tab proj-tab-active" data-project="satty">[ satty ]</button>
         <button class="proj-tab" data-project="match3r">[ match3r ]</button>
         <button class="proj-tab" data-project="prism">[ prism ]</button>
+        <button class="proj-tab" data-project="ticketdesk">[ ticketdesk ]</button>
     </div>
 
     <div class="proj-panels-wrap">
@@ -341,6 +342,35 @@
                     <li><strong>Pixel</strong>: stackable hand-tracked pixelation windows; lock with a pinch gesture, wipe with an open palm; overlapping windows re-pixelate naturally</li>
 					<li><strong>Dimensions</strong>: hand-tracked hypserspace window</li>
                     <li>Hand hover mode selection: hold index finger over any button for 5 seconds to switch modes without clicking</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="proj-panel" data-project-panel="ticketdesk">
+        <div class="proj-img-wrap">
+            <video class="proj-img" src="projects/TicketDesk/ticketdesk_demo.webm" autoplay muted loop playsinline></video>
+        </div>
+        <div class="proj-info">
+            <div class="proj-title">TicketDesk</div>
+            <div class="proj-subtitle">Customer Support Ticket System</div>
+            <div class="proj-tags">
+                <span class="tag">C#</span>
+                <span class="tag">ASP.NET Core</span>
+                <span class="tag">Angular</span>
+                <span class="tag">SQL Server</span>
+                <span class="tag">EF Core</span>
+            </div>
+            <div class="proj-desc">
+                <p>A customer support ticket system. Customers open tickets about products, support agents move them through a workflow, and leads get reports on resolution times against SLA targets.</p>
+                <ul class="proj-feat-list">
+                    <li><strong>Backend</strong>: C# / ASP.NET Core Web API on .NET 10, Entity Framework Core, Microsoft SQL Server, and JWT login with separate customer and agent roles</li>
+                    <li><strong>Frontend</strong>: Angular 21 with Angular Material, with login, ticket list, ticket detail, new-ticket and reports screens</li>
+                    <li><strong>Database</strong>: SQL-first schema with CHECK constraints, indexes, a view and a stored procedure for the SLA report; EF Core is used only to read and write data</li>
+                    <li><strong>Workflow rules</strong>: status changes are validated and every change is recorded</li>
+                    <li><strong>Concurrency</strong>: if two agents edit the same ticket at once, the second save gets a 409 Conflict instead of silently overwriting the first</li>
+                    <li><strong>Security</strong>: salted password hashes, standardized error responses, and customers can't find other customers' tickets by guessing IDs</li>
+                    <li><strong>Tests</strong>: xUnit unit tests for the workflow, integration tests running the real API against a test SQL Server database, and Vitest tests on the Angular side</li>
                 </ul>
             </div>
         </div>
